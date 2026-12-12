@@ -13,8 +13,13 @@ git init -b main
 git config --local core.quotepath false
 ```
 
-### 第 2 步：配置 `.gitignore`（原始二进制资料不入 Git）
-复制本仓库的 `.gitignore`，把课件 PDF、PPT、Word、压缩包、往年试题等二进制参考资料全部排除在 Git 之外——Git 只用来追踪你真正长出来的**知识树文本、代码与范式演进**。
+### 第 2 步：配置 `.gitignore` 与 Obsidian 跨平台链接（推荐）
+- **原始二进制不入 Git**：复制本仓库的 `.gitignore`，将 `refs/` 下的课件 PDF、PPT、Word、往年试题等二进制参考资料全部排除在 Git 之外——Git 只追踪你真正长出来的**知识树文本、代码与范式演进**。
+- **Obsidian 最佳兼容配置**（兼得 Obsidian 图谱/反链与 GitHub/VS Code/Antigravity 原生跳转）：
+  在 Obsidian「设置 → 文件与链接」中：
+  1. 关闭 **使用 `[[Wikilinks]]`**；
+  2. 将 **新链接格式** 设为 **基于当前文件的相对路径**。
+  这样在 Obsidian 里依然可以打 `[[` 自动补全、正常使用关系图谱与反向链接，底层存的却是全平台通用的标准 Markdown 相对链接 `[标题](./path.md)`。
 
 ### 第 3 步：拷贝范式箱并启用 `AGENTS.md`
 1. 将本 `learning-paradigm/` 文件夹整体复制到新学科根目录。

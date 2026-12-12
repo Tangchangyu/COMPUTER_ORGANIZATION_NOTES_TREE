@@ -1,5 +1,5 @@
 # ==========================================
-# macOS / Editor / OS clutter
+# macOS / Editor / Obsidian transient state
 # ==========================================
 .DS_Store
 ._*
@@ -11,6 +11,7 @@ Thumbs.db
 *~
 .vscode/
 .idea/
+.obsidian/
 
 # ==========================================
 # Python / Tooling / Temp artifacts
@@ -37,10 +38,7 @@ venv/
 *.rar
 *.7z
 
-# 忽略往年试题与复习资料子目录（含大体积笔记及敏感试题，防止误提交）
-往年资料/*
-!往年资料/.gitkeep
-实验/*
-!实验/.gitkeep
-课件与课程作业/*
-!课件与课程作业/.gitkeep
+# refs/ 下仅跟踪纯文本课程目录，忽略所有原始课件、实验与往年试题
+refs/**
+!refs/
+!refs/课本目录.md

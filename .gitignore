@@ -24,23 +24,23 @@ venv/
 .cache/
 
 # ==========================================
-# Raw binary courseware & archives (provisional)
+# Binary courseware, exams & lab docs (never tracked in Git)
 # ==========================================
-# 默认排除大体积二进制资料（如 PDF/PPT/Word/压缩包），原因：
-# 1. 避免 Git 仓库长期膨胀（当前课件已 23MB，且未启用 git-lfs）
-# 2. 保护课程课件/教材版权，方便未来公开或迁移范式模板
-# 如确认本仓库仅作私有完整备份，可删除下方规则或迁移至 Git LFS。
-课件与课程作业/*.pdf
-课件与课程作业/*.ppt
-课件与课程作业/*.pptx
-课件与课程作业/*.doc
-课件与课程作业/*.docx
-往年资料/*.pdf
-往年资料/*.doc
-往年资料/*.docx
-往年资料/*.zip
-往年资料/*.rar
-往年资料/*.7z
-往年资料/*.png
-往年资料/*.jpg
-往年资料/*.jpeg
+*.pdf
+*.ppt
+*.pptx
+*.doc
+*.docx
+*.xls
+*.xlsx
+*.zip
+*.rar
+*.7z
+
+# 忽略往年试题与复习资料子目录（含大体积笔记及敏感试题，防止误提交）
+往年资料/*
+!往年资料/.gitkeep
+实验/*
+!实验/.gitkeep
+课件与课程作业/*
+!课件与课程作业/.gitkeep

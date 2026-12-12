@@ -1,0 +1,308 @@
+{
+  "nodes": [
+    {
+      "id": "trunk",
+      "type": "file",
+      "file": "00_树干总览.md",
+      "x": 810,
+      "y": -320,
+      "width": 480,
+      "height": 230,
+      "color": "5"
+    },
+    {
+      "id": "grp_act1",
+      "type": "group",
+      "x": 0,
+      "y": 0,
+      "width": 340,
+      "height": 540,
+      "color": "1",
+      "label": "第一幕 · 表示与算力（第 2 章）"
+    },
+    {
+      "id": "a1_enc",
+      "type": "text",
+      "x": 20,
+      "y": 40,
+      "width": 300,
+      "height": 130,
+      "text": "### 定点整数与字符编码\n- 原码 / 反码 / 补码 / 移码\n- 补码统一加减电路\n- ASCII / Unicode / 汉字编码"
+    },
+    {
+      "id": "a1_fp",
+      "type": "text",
+      "x": 20,
+      "y": 195,
+      "width": 300,
+      "height": 130,
+      "text": "### IEEE 754 浮点表示与运算\n- 符号位 S + 移码阶码 E + 隐藏尾数 M\n- 规格化 / 非规格化 / NaN / ∞\n- 对阶 → 尾数运算 → 规格化 → 舍入"
+    },
+    {
+      "id": "a1_alu",
+      "type": "text",
+      "x": 20,
+      "y": 350,
+      "width": 300,
+      "height": 165,
+      "text": "### ALU 与条件标志位\n- 补码加减溢出判别\n- 逻辑/算术移位、补码一位乘除\n- **CF / OF / ZF / SF** 标志位"
+    },
+    {
+      "id": "grp_act2",
+      "type": "group",
+      "x": 420,
+      "y": 0,
+      "width": 380,
+      "height": 760,
+      "color": "2",
+      "label": "第二幕 · 软硬契约 ISA（第 1、4 章）🌱"
+    },
+    {
+      "id": "a2_rtl",
+      "type": "file",
+      "file": "notes/RTL寄存器传送级.md",
+      "x": 440,
+      "y": 40,
+      "width": 340,
+      "height": 170,
+      "color": "2"
+    },
+    {
+      "id": "a2_expop",
+      "type": "file",
+      "file": "notes/扩展操作码.md",
+      "x": 440,
+      "y": 230,
+      "width": 340,
+      "height": 170,
+      "color": "2"
+    },
+    {
+      "id": "a2_endian",
+      "type": "file",
+      "file": "notes/大端与小端字节序.md",
+      "x": 440,
+      "y": 420,
+      "width": 340,
+      "height": 170,
+      "color": "2"
+    },
+    {
+      "id": "a2_addr",
+      "type": "text",
+      "x": 440,
+      "y": 610,
+      "width": 340,
+      "height": 125,
+      "text": "### 寻址方式与 ISA 流派\n- 指令寻址 / 数据寻址（EA 计算）\n- 数据边界对齐\n- **RISC vs CISC**"
+    },
+    {
+      "id": "grp_act3",
+      "type": "group",
+      "x": 880,
+      "y": 0,
+      "width": 340,
+      "height": 540,
+      "color": "3",
+      "label": "第三幕 · CPU 与流水线（第 1.5、5 章）"
+    },
+    {
+      "id": "a3_dp",
+      "type": "text",
+      "x": 900,
+      "y": 40,
+      "width": 300,
+      "height": 135,
+      "text": "### 指令周期与数据通路\n- PC / IR / MAR / MDR / GPRs / PSR\n- 单周期 vs 多周期数据通路\n- 微操作（μOP）与 WMFC 时序"
+    },
+    {
+      "id": "a3_cu",
+      "type": "text",
+      "x": 900,
+      "y": 195,
+      "width": 300,
+      "height": 135,
+      "text": "### 控制器设计哲学\n- **硬布线控制器（CU）**：快、RISC\n- **微程序控制器**：控存 CM、CISC"
+    },
+    {
+      "id": "a3_pipe",
+      "type": "text",
+      "x": 900,
+      "y": 350,
+      "width": 300,
+      "height": 165,
+      "text": "### 性能指标与 5 级流水线\n- CPU 执行时间 = 指令数 × CPI × 时钟周期\n- IF / ID / EX / MEM / WB 时空图\n- **三大冒险**（结构 / 数据转发 / 控制）"
+    },
+    {
+      "id": "grp_act4",
+      "type": "group",
+      "x": 1300,
+      "y": 0,
+      "width": 340,
+      "height": 540,
+      "color": "4",
+      "label": "第四幕 · 对抗存储墙（第 3 章）"
+    },
+    {
+      "id": "a4_ram",
+      "type": "text",
+      "x": 1320,
+      "y": 40,
+      "width": 300,
+      "height": 135,
+      "text": "### 主存构建与芯片扩展\n- SRAM / DRAM（刷新）/ ROM\n- 位扩展 / 字扩展 / 字位同时扩展\n- 片选信号 CS 译码逻辑"
+    },
+    {
+      "id": "a4_cache",
+      "type": "text",
+      "x": 1320,
+      "y": 195,
+      "width": 300,
+      "height": 135,
+      "text": "### 高速缓冲存储器（Cache）\n- 直接 / 全相联 / 组相联（Tag/Index/Offset）\n- LRU / FIFO 与 Write-Back / Write-Through\n- 总容量与平均访存时间（AMAT）"
+    },
+    {
+      "id": "a4_vm",
+      "type": "text",
+      "x": 1320,
+      "y": 350,
+      "width": 300,
+      "height": 165,
+      "text": "### 虚拟存储器与分页\n- 页式 / 段式 / 段页式管理\n- 多级页表（PTE）与 **TLB 快表**\n- TLB → 页表 → Cache 接力与**缺页异常**"
+    },
+    {
+      "id": "grp_act5",
+      "type": "group",
+      "x": 1720,
+      "y": 0,
+      "width": 340,
+      "height": 540,
+      "color": "6",
+      "label": "第五幕 · 控制权与外部世界（第 5.5、6 章）"
+    },
+    {
+      "id": "a5_intr",
+      "type": "text",
+      "x": 1740,
+      "y": 40,
+      "width": 300,
+      "height": 145,
+      "text": "### 异常与向量中断\n- 内部异常 vs 外部中断\n- 关中断 → 保存断点/现场 → 取向量\n- ISR 执行 → 恢复现场返回"
+    },
+    {
+      "id": "a5_bus",
+      "type": "text",
+      "x": 1740,
+      "y": 205,
+      "width": 300,
+      "height": 130,
+      "text": "### 系统总线\n- 仲裁（链式 / 计数器 / 独立请求）\n- 定时（同步 / 异步 / 半同步）\n- 带宽与突发传输计算"
+    },
+    {
+      "id": "a5_io",
+      "type": "text",
+      "x": 1740,
+      "y": 355,
+      "width": 300,
+      "height": 160,
+      "text": "### I/O 接口与控制三部曲\n- 独立编址 vs 统一编址（MMIO）\n- 程序查询 → 中断驱动 → **DMA**\n- 磁盘存取时间与中断占 CPU 比"
+    },
+    {
+      "id": "toy_os",
+      "type": "text",
+      "x": 810,
+      "y": 820,
+      "width": 480,
+      "height": 150,
+      "color": "5",
+      "text": "## 终幕：站在硅片之上——迈向 Toy OS\n- **Bootloader & 上下文切换**：ISA + 寄存器 + 字节序\n- **虚拟内存隔离**：多级页表 + TLB + 缺页处理\n- **系统调用与抢占调度**：异常 / 向量中断\n- **外设驱动**：MMIO + 中断 + DMA"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e_1_2",
+      "fromNode": "grp_act1",
+      "fromSide": "right",
+      "toNode": "grp_act2",
+      "toSide": "left",
+      "label": "算力 → 契约"
+    },
+    {
+      "id": "e_2_3",
+      "fromNode": "grp_act2",
+      "fromSide": "right",
+      "toNode": "grp_act3",
+      "toSide": "left",
+      "label": "契约 → 引擎"
+    },
+    {
+      "id": "e_3_4",
+      "fromNode": "grp_act3",
+      "fromSide": "right",
+      "toNode": "grp_act4",
+      "toSide": "left",
+      "label": "高速 CPU 撞上存储墙"
+    },
+    {
+      "id": "e_4_5",
+      "fromNode": "grp_act4",
+      "fromSide": "right",
+      "toNode": "grp_act5",
+      "toSide": "left",
+      "label": "缺页与外部交互"
+    },
+    {
+      "id": "e_alu_addr",
+      "fromNode": "a1_alu",
+      "fromSide": "right",
+      "toNode": "a2_addr",
+      "toSide": "left",
+      "color": "1",
+      "label": "CF/OF/ZF/SF 驱动条件转移"
+    },
+    {
+      "id": "e_addr_pipe",
+      "fromNode": "a2_addr",
+      "fromSide": "right",
+      "toNode": "a3_pipe",
+      "toSide": "left",
+      "color": "2",
+      "label": "RISC 规整格式赋能流水线"
+    },
+    {
+      "id": "e_vm_intr",
+      "fromNode": "a4_vm",
+      "fromSide": "right",
+      "toNode": "a5_intr",
+      "toSide": "left",
+      "color": "4",
+      "label": "缺页异常陷入内核"
+    },
+    {
+      "id": "e_act2_os",
+      "fromNode": "grp_act2",
+      "fromSide": "bottom",
+      "toNode": "toy_os",
+      "toSide": "left",
+      "color": "5"
+    },
+    {
+      "id": "e_act4_os",
+      "fromNode": "a4_vm",
+      "fromSide": "bottom",
+      "toNode": "toy_os",
+      "toSide": "top",
+      "color": "5",
+      "label": "分页与隔离"
+    },
+    {
+      "id": "e_act5_os",
+      "fromNode": "grp_act5",
+      "fromSide": "bottom",
+      "toNode": "toy_os",
+      "toSide": "right",
+      "color": "5",
+      "label": "中断调度与驱动"
+    }
+  ]
+}

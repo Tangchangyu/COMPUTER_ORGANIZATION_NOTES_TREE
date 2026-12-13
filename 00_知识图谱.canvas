@@ -1,315 +1,43 @@
 {
-  "nodes": [
-    {
-      "id": "trunk",
-      "type": "text",
-      "x": 700,
-      "y": -200,
-      "width": 320,
-      "height": 80,
-      "color": "5",
-      "text": "### [00 树干总览](00_树干总览.md)\n从硅片到操作系统的五幕主线"
-    },
-    {
-      "id": "act1",
-      "type": "text",
-      "x": -100,
-      "y": 0,
-      "width": 260,
-      "height": 90,
-      "color": "1",
-      "text": "### 第一幕 · 表示与算力\n补码 · IEEE 754 · ALU 标志位"
-    },
-    {
-      "id": "act2",
-      "type": "text",
-      "x": 260,
-      "y": 0,
-      "width": 260,
-      "height": 90,
-      "color": "2",
-      "text": "### 第二幕 · 软硬契约 ISA 🌱\n指令格式 · 字节序 · 寻址方式"
-    },
-    {
-      "id": "act3",
-      "type": "text",
-      "x": 820,
-      "y": 0,
-      "width": 260,
-      "height": 90,
-      "color": "3",
-      "text": "### 第三幕 · CPU 与流水线\n数据通路 · 控制器 · 5 级流水"
-    },
-    {
-      "id": "act4",
-      "type": "text",
-      "x": 1180,
-      "y": 0,
-      "width": 260,
-      "height": 90,
-      "color": "4",
-      "text": "### 第四幕 · 对抗存储墙\n主存扩展 · Cache · 虚拟内存"
-    },
-    {
-      "id": "act5",
-      "type": "text",
-      "x": 1540,
-      "y": 0,
-      "width": 260,
-      "height": 90,
-      "color": "6",
-      "text": "### 第五幕 · 控制权与 I/O\n异常中断 · 总线 · MMIO / DMA"
-    },
-    {
-      "id": "n_01",
-      "type": "text",
-      "x": 200,
-      "y": 155,
-      "width": 240,
-      "height": 70,
-      "color": "2",
-      "text": "**[01 RTL 寄存器传送级](notes/02_指令系统/01_RTL寄存器传送级.md)**\n指令与微操作的形式化描述"
-    },
-    {
-      "id": "n_02",
-      "type": "text",
-      "x": 200,
-      "y": 245,
-      "width": 240,
-      "height": 70,
-      "color": "2",
-      "text": "**[02 扩展操作码](notes/02_指令系统/02_扩展操作码.md)**\n定长指令的前缀编码扩容"
-    },
-    {
-      "id": "n_03",
-      "type": "text",
-      "x": 200,
-      "y": 335,
-      "width": 240,
-      "height": 70,
-      "color": "2",
-      "text": "**[03 大端与小端字节序](notes/02_指令系统/03_大端与小端字节序.md)**\n多字节数据的内存排列约定"
-    },
-    {
-      "id": "n_03a",
-      "type": "text",
-      "x": 500,
-      "y": 337,
-      "width": 240,
-      "height": 66,
-      "text": "↳ **[03a MSB 与 LSB](notes/02_指令系统/03a_MSB与LSB.md)**\n最高/最低有效字节与比特"
-    },
-    {
-      "id": "n_04",
-      "type": "text",
-      "x": 200,
-      "y": 460,
-      "width": 240,
-      "height": 70,
-      "color": "2",
-      "text": "**[04 寻址方式](notes/02_指令系统/04_寻址方式.md)**\n形式地址 A → 有效地址 EA"
-    },
-    {
-      "id": "n_04a",
-      "type": "text",
-      "x": 500,
-      "y": 430,
-      "width": 250,
-      "height": 66,
-      "text": "↳ **[04a 指令与数据寻址关系](notes/02_指令系统/04a_指令寻址与数据寻址的关系.md)**\n分类并列，硬件时序接力与复用"
-    },
-    {
-      "id": "n_04b",
-      "type": "text",
-      "x": 500,
-      "y": 515,
-      "width": 250,
-      "height": 66,
-      "text": "↳ **[04b 立即寻址](notes/02_指令系统/04b_立即寻址.md)**\n立即数直接编入指令字（IR）"
-    },
-    {
-      "id": "toy_os",
-      "type": "text",
-      "x": 760,
-      "y": 650,
-      "width": 380,
-      "height": 86,
-      "color": "5",
-      "text": "### 终幕 · 托起 Toy OS\nBootloader · 分页与缺页 · 中断调度 · MMIO/DMA"
-    },
-    {
-      "id": "ex_34",
-      "type": "text",
-      "x": -100,
-      "y": 658,
-      "width": 260,
-      "height": 70,
-      "text": "📝 **[三四章习题参考答案](notes/99_习题解析/三四章习题参考答案.md)**\n存储系统与指令系统 21 题精解"
-    }
-  ],
-  "edges": [
-    {
-      "id": "e_trunk_a1",
-      "fromNode": "trunk",
-      "fromSide": "bottom",
-      "toNode": "act1",
-      "toSide": "top",
-      "color": "5"
-    },
-    {
-      "id": "e_trunk_a2",
-      "fromNode": "trunk",
-      "fromSide": "bottom",
-      "toNode": "act2",
-      "toSide": "top",
-      "color": "5"
-    },
-    {
-      "id": "e_trunk_a3",
-      "fromNode": "trunk",
-      "fromSide": "bottom",
-      "toNode": "act3",
-      "toSide": "top",
-      "color": "5"
-    },
-    {
-      "id": "e_trunk_a4",
-      "fromNode": "trunk",
-      "fromSide": "bottom",
-      "toNode": "act4",
-      "toSide": "top",
-      "color": "5"
-    },
-    {
-      "id": "e_trunk_a5",
-      "fromNode": "trunk",
-      "fromSide": "bottom",
-      "toNode": "act5",
-      "toSide": "top",
-      "color": "5"
-    },
-    {
-      "id": "e_1_2",
-      "fromNode": "act1",
-      "fromSide": "right",
-      "toNode": "act2",
-      "toSide": "left",
-      "label": "算力 → 契约"
-    },
-    {
-      "id": "e_2_3",
-      "fromNode": "act2",
-      "fromSide": "right",
-      "toNode": "act3",
-      "toSide": "left",
-      "label": "契约 → 引擎"
-    },
-    {
-      "id": "e_3_4",
-      "fromNode": "act3",
-      "fromSide": "right",
-      "toNode": "act4",
-      "toSide": "left",
-      "label": "撞上存储墙"
-    },
-    {
-      "id": "e_4_5",
-      "fromNode": "act4",
-      "fromSide": "right",
-      "toNode": "act5",
-      "toSide": "left",
-      "label": "缺页与外部交互"
-    },
-    {
-      "id": "e_a2_01",
-      "fromNode": "act2",
-      "fromSide": "bottom",
-      "toNode": "n_01",
-      "toSide": "left",
-      "color": "2"
-    },
-    {
-      "id": "e_a2_02",
-      "fromNode": "act2",
-      "fromSide": "bottom",
-      "toNode": "n_02",
-      "toSide": "left",
-      "color": "2"
-    },
-    {
-      "id": "e_a2_03",
-      "fromNode": "act2",
-      "fromSide": "bottom",
-      "toNode": "n_03",
-      "toSide": "left",
-      "color": "2"
-    },
-    {
-      "id": "e_a2_04",
-      "fromNode": "act2",
-      "fromSide": "bottom",
-      "toNode": "n_04",
-      "toSide": "left",
-      "color": "2"
-    },
-    {
-      "id": "e_03_03a",
-      "fromNode": "n_03",
-      "fromSide": "right",
-      "toNode": "n_03a",
-      "toSide": "left",
-      "color": "2",
-      "label": "子概念"
-    },
-    {
-      "id": "e_04_04a",
-      "fromNode": "n_04",
-      "fromSide": "right",
-      "toNode": "n_04a",
-      "toSide": "left",
-      "color": "2",
-      "label": "辨析"
-    },
-    {
-      "id": "e_04_04b",
-      "fromNode": "n_04",
-      "fromSide": "right",
-      "toNode": "n_04b",
-      "toSide": "left",
-      "color": "2",
-      "label": "细化"
-    },
-    {
-      "id": "e_a1_os",
-      "fromNode": "act1",
-      "fromSide": "bottom",
-      "toNode": "toy_os",
-      "toSide": "left",
-      "color": "5"
-    },
-    {
-      "id": "e_a3_os",
-      "fromNode": "act3",
-      "fromSide": "bottom",
-      "toNode": "toy_os",
-      "toSide": "top",
-      "color": "5"
-    },
-    {
-      "id": "e_a4_os",
-      "fromNode": "act4",
-      "fromSide": "bottom",
-      "toNode": "toy_os",
-      "toSide": "top",
-      "color": "5"
-    },
-    {
-      "id": "e_a5_os",
-      "fromNode": "act5",
-      "fromSide": "bottom",
-      "toNode": "toy_os",
-      "toSide": "right",
-      "color": "5"
-    }
-  ]
+	"nodes":[
+		{"id":"trunk","type":"text","text":"### [00 树干总览](00_树干总览.md)\n从硅片到操作系统的五幕主线","x":700,"y":-200,"width":320,"height":80,"color":"5"},
+		{"id":"act1","type":"text","text":"### 第一幕 · 表示与算力\n补码 · IEEE 754 · ALU 标志位","x":-220,"y":0,"width":260,"height":90,"color":"1"},
+		{"id":"act2","type":"text","text":"### 第二幕 · 软硬契约 ISA 🌱\n指令格式 · 字节序 · 寻址方式","x":260,"y":0,"width":260,"height":90,"color":"2"},
+		{"id":"act3","type":"text","text":"### 第三幕 · CPU 与流水线\n数据通路 · 控制器 · 5 级流水","x":820,"y":0,"width":260,"height":90,"color":"3"},
+		{"id":"act4","type":"text","text":"### 第四幕 · 对抗存储墙\n主存扩展 · Cache · 虚拟内存","x":1260,"y":0,"width":260,"height":90,"color":"4"},
+		{"id":"act5","type":"text","text":"### 第五幕 · 控制权与 I/O\n异常中断 · 总线 · MMIO / DMA","x":1760,"y":0,"width":260,"height":90,"color":"6"},
+		{"id":"n_01","type":"text","text":"**[01 RTL 寄存器传送级](notes/02_指令系统/01_RTL寄存器传送级.md)**\n指令与微操作的形式化描述","x":200,"y":155,"width":240,"height":70,"color":"2"},
+		{"id":"n_02","type":"text","text":"**[02 扩展操作码](notes/02_指令系统/02_扩展操作码.md)**\n定长指令的前缀编码扩容","x":200,"y":245,"width":240,"height":70,"color":"2"},
+		{"id":"n_03","type":"text","text":"**[03 大端与小端字节序](notes/02_指令系统/03_大端与小端字节序.md)**\n多字节数据的内存排列约定","x":200,"y":335,"width":240,"height":70,"color":"2"},
+		{"id":"n_03a","type":"text","text":"↳ **[03a MSB 与 LSB](notes/02_指令系统/03a_MSB与LSB.md)**\n最高/最低有效字节与比特","x":480,"y":337,"width":240,"height":66},
+		{"id":"n_04","type":"text","text":"**[04 寻址方式](notes/02_指令系统/04_寻址方式.md)**\n形式地址 A → 有效地址 EA","x":200,"y":460,"width":240,"height":70,"color":"2"},
+		{"id":"n_04a","type":"text","text":"↳ **[04a 指令与数据寻址关系](notes/02_指令系统/04a_指令寻址与数据寻址的关系.md)**\n分类并列，硬件时序接力与复用","x":500,"y":430,"width":250,"height":66},
+		{"id":"n_04b","type":"text","text":"↳ **[04b 立即寻址](notes/02_指令系统/04b_立即寻址.md)**\n立即数直接编入指令字（IR）","x":500,"y":515,"width":250,"height":66},
+		{"id":"n_04c","type":"text","text":"↳ **[04c 基址与变址寻址](notes/02_指令系统/04c_基址寻址与变址寻址.md)**\n同式异魂：重定位 vs 数组遍历","x":500,"y":600,"width":250,"height":66},
+		{"id":"ex_34","type":"text","text":"📝 **[三四章习题参考答案](notes/99_习题解析/三四章习题参考答案.md)**\n存储系统与指令系统 21 题精解","x":-100,"y":658,"width":260,"height":70},
+		{"id":"toy_os","type":"text","text":"### 终幕 · 托起 Toy OS\nBootloader · 分页与缺页 · 中断调度 · MMIO/DMA","x":670,"y":1020,"width":380,"height":86,"color":"5"}
+	],
+	"edges":[
+		{"id":"e_trunk_a1","fromNode":"trunk","fromSide":"bottom","toNode":"act1","toSide":"top","color":"5"},
+		{"id":"e_trunk_a2","fromNode":"trunk","fromSide":"bottom","toNode":"act2","toSide":"top","color":"5"},
+		{"id":"e_trunk_a3","fromNode":"trunk","fromSide":"bottom","toNode":"act3","toSide":"top","color":"5"},
+		{"id":"e_trunk_a4","fromNode":"trunk","fromSide":"bottom","toNode":"act4","toSide":"top","color":"5"},
+		{"id":"e_trunk_a5","fromNode":"trunk","fromSide":"bottom","toNode":"act5","toSide":"top","color":"5"},
+		{"id":"e_1_2","fromNode":"act1","fromSide":"right","toNode":"act2","toSide":"left","label":"算力 → 契约"},
+		{"id":"e_2_3","fromNode":"act2","fromSide":"right","toNode":"act3","toSide":"left","label":"契约 → 引擎"},
+		{"id":"e_3_4","fromNode":"act3","fromSide":"right","toNode":"act4","toSide":"left","label":"撞上存储墙"},
+		{"id":"e_4_5","fromNode":"act4","fromSide":"right","toNode":"act5","toSide":"left","label":"缺页与外部交互"},
+		{"id":"e_a2_01","fromNode":"act2","fromSide":"bottom","toNode":"n_01","toSide":"left","color":"2"},
+		{"id":"e_a2_02","fromNode":"act2","fromSide":"bottom","toNode":"n_02","toSide":"left","color":"2"},
+		{"id":"e_a2_03","fromNode":"act2","fromSide":"bottom","toNode":"n_03","toSide":"left","color":"2"},
+		{"id":"e_a2_04","fromNode":"act2","fromSide":"bottom","toNode":"n_04","toSide":"left","color":"2"},
+		{"id":"e_03_03a","fromNode":"n_03","fromSide":"right","toNode":"n_03a","toSide":"left","color":"2"},
+		{"id":"e_04_04a","fromNode":"n_04","fromSide":"right","toNode":"n_04a","toSide":"left","color":"2"},
+		{"id":"e_04_04b","fromNode":"n_04","fromSide":"right","toNode":"n_04b","toSide":"left","color":"2"},
+		{"id":"e_04_04c","fromNode":"n_04","fromSide":"right","toNode":"n_04c","toSide":"left","color":"2"},
+		{"id":"e_a1_os","fromNode":"act1","fromSide":"bottom","toNode":"toy_os","toSide":"left","color":"5"},
+		{"id":"e_a3_os","fromNode":"act3","fromSide":"bottom","toNode":"toy_os","toSide":"top","color":"5"},
+		{"id":"e_a4_os","fromNode":"act4","fromSide":"bottom","toNode":"toy_os","toSide":"top","color":"5"},
+		{"id":"e_a5_os","fromNode":"act5","fromSide":"bottom","toNode":"toy_os","toSide":"right","color":"5"}
+	]
 }

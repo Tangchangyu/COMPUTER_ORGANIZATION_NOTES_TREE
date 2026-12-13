@@ -66,3 +66,18 @@
   - `paradigm: ...` — `AGENTS.md` 或 `learning-paradigm/` 理念演进
   - `chore: ...` — 仓库维护与配置调整
 - **里程碑 Tag**：`ch01-done`、`midterm-ready`、`final-ready`、`paradigm-v0.2` 等。
+
+---
+
+## 4. 支持与赞赏
+
+本仓库所有原创知识树笔记与跨学科范式模板永久免费开源。如果对你的学习有帮助，欢迎点一颗 **Star**，或展开下方赞赏码请作者喝杯咖啡（纯属自愿）：
+
+<details>
+<summary>☕ 点击展开微信赞赏码（山风）</summary>
+
+<p align="center">
+  <img src="./assets/wechat-sponsor.jpg" alt="微信赞赏码（山风）" width="240" />
+</p>
+
+</details>

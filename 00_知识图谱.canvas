@@ -1,6 +1,6 @@
 {
 	"nodes":[
-		{"id":"grp_act2","type":"group","x":280,"y":0,"width":380,"height":1140,"color":"2","label":"第二幕 · 软硬契约 ISA（第 1、4 章）🌱"},
+		{"id":"grp_act2","type":"group","x":280,"y":0,"width":380,"height":1310,"color":"2","label":"第二幕 · 软硬契约 ISA（第 1、4 章）🌱"},
 		{"id":"grp_act1","type":"group","x":-280,"y":0,"width":340,"height":540,"color":"1","label":"第一幕 · 表示与算力（第 2 章）"},
 		{"id":"grp_act3","type":"group","x":880,"y":0,"width":340,"height":540,"color":"3","label":"第三幕 · CPU 与流水线（第 1.5、5 章）"},
 		{"id":"grp_act4","type":"group","x":1560,"y":0,"width":340,"height":540,"color":"4","label":"第四幕 · 对抗存储墙（第 3 章）"},
@@ -15,6 +15,7 @@
 		{"id":"a2_addr","type":"file","file":"notes/02_指令系统/04_寻址方式.md","x":300,"y":610,"width":340,"height":170,"color":"2"},
 		{"id":"a2_msblsb","type":"file","file":"notes/02_指令系统/03a_MSB与LSB.md","x":300,"y":800,"width":340,"height":150,"color":"2"},
 		{"id":"a2_addr_rel","type":"file","file":"notes/02_指令系统/04a_指令寻址与数据寻址的关系.md","x":300,"y":970,"width":340,"height":150,"color":"2"},
+		{"id":"a2_imm","type":"file","file":"notes/02_指令系统/04b_立即寻址.md","x":300,"y":1140,"width":340,"height":150,"color":"2"},
 		{"id":"a3_dp","type":"text","text":"### 指令周期与数据通路\n- PC / IR / MAR / MDR / GPRs / PSR\n- 单周期 vs 多周期数据通路\n- 微操作（μOP）与 WMFC 时序","x":900,"y":40,"width":300,"height":135},
 		{"id":"a3_cu","type":"text","text":"### 控制器设计哲学\n- **硬布线控制器（CU）**：快、RISC\n- **微程序控制器**：控存 CM、CISC","x":900,"y":195,"width":300,"height":135},
 		{"id":"a3_pipe","type":"text","text":"### 性能指标与 5 级流水线\n- CPU 执行时间 = 指令数 × CPI × 时钟周期\n- IF / ID / EX / MEM / WB 时空图\n- **三大冒险**（结构 / 数据转发 / 控制）","x":900,"y":350,"width":300,"height":165},

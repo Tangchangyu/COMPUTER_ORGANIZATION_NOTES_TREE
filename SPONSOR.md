@@ -5,7 +5,7 @@
 如果这些笔记或这套「有机生长知识树」学习方法对你的学习与复习有所帮助，欢迎请作者喝杯咖啡（纯属自愿赞赏）：
 
 <p align="center">
-  <img src="./assets/wechat-sponsor.jpg" alt="微信赞赏码（山风）" width="260" />
+  <img src="./assets/wechat-sponsor.jpg" alt="微信赞赏码" width="220" />
 </p>
 
 感谢你的支持与 Star！返回 [README](./README.md) 或 [00_树干总览](./00_树干总览.md)。

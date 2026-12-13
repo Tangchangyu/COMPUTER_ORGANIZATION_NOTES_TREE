@@ -15,7 +15,7 @@
 		{"id":"n_04b","type":"text","text":"↳ **[04b 立即寻址](notes/02_指令系统/04b_立即寻址.md)**\n立即数直接编入指令字（IR）","x":500,"y":515,"width":250,"height":66},
 		{"id":"n_04c","type":"text","text":"↳ **[04c 基址与变址寻址](notes/02_指令系统/04c_基址寻址与变址寻址.md)**\n同式异魂：重定位 vs 数组遍历","x":500,"y":600,"width":250,"height":66},
 		{"id":"n_4_01","type":"text","text":"**[01 编址方式与编址范围](notes/04_存储系统/01_编址方式与编址范围.md)**\nMAR/MDR 位宽与十六进制区间","x":1260,"y":155,"width":260,"height":70,"color":"4"},
-		{"id":"ex_34","type":"text","text":"📝 **[三四章习题参考答案](notes/99_习题解析/三四章习题参考答案.md)**\n存储系统与指令系统 21 题精解","x":-100,"y":658,"width":260,"height":70},
+		{"id":"ex_34","type":"text","text":"📝 **[三四章习题集](notes/99_习题解析/三四章习题集.md)** ↔ **[参考答案](notes/99_习题解析/三四章习题参考答案.md)**\n21 题逐题双向跳转","x":-100,"y":658,"width":280,"height":70},
 		{"id":"toy_os","type":"text","text":"### 终幕 · 托起 Toy OS\nBootloader · 分页与缺页 · 中断调度 · MMIO/DMA","x":670,"y":1020,"width":380,"height":86,"color":"5"}
 	],
 	"edges":[
